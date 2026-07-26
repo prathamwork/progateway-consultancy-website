@@ -8,6 +8,7 @@ import {
   useRouter,
 } from "@tanstack/react-router";
 import { useEffect, type ReactNode } from "react";
+import { SpeedInsights } from "@vercel/speed-insights/react";
 
 import appCss from "../styles.css?url";
 import { AnalyticsScripts } from "../components/analytics-scripts";
@@ -286,6 +287,7 @@ function RootComponent() {
         <StickyActions />
         <PageScrollControl />
         <AnalyticsScripts />
+        <SpeedInsights />
       </div>
     </QueryClientProvider>
   );
