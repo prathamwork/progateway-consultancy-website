@@ -17,6 +17,7 @@ import { SiteHeader } from "../components/site-header";
 import { StickyActions } from "../components/sticky-actions";
 import { SITE } from "../lib/site";
 import { jsonLd, organizationSchema } from "../lib/seo";
+import { SpeedInsights } from "@vercel/speed-insights/react";
 
 function NotFoundComponent() {
   return (
@@ -286,6 +287,7 @@ function RootComponent() {
         <StickyActions />
         <PageScrollControl />
         <AnalyticsScripts />
+        <SpeedInsights />
       </div>
     </QueryClientProvider>
   );
