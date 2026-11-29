@@ -254,6 +254,8 @@ function RootShell({ children }: { children: ReactNode }) {
     <html lang="en-IN">
       <head>
         <HeadContent />
+        <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9907316904563204"
+     crossorigin="anonymous"></script>
       </head>
 
       <body>
